@@ -1,5 +1,6 @@
 from datetime import datetime
 
+# pyrefly: ignore [missing-import]
 from flask import Flask, has_request_context, jsonify, redirect, request
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
@@ -37,7 +38,10 @@ load_dotenv()
 
 AI_PROVIDER = os.getenv("AI_PROVIDER", "gemini").lower()
 
+from flask_cors import CORS
+
 app = Flask(__name__)
+CORS(app)
 
 # Configure Flask for production readiness
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max file size

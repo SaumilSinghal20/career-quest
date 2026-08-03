@@ -35,7 +35,7 @@ export default function AboutUs() {
             Career guidance should explain the next move, not create another dependency.
           </h1>
           <p className="mt-7 max-w-3xl text-xl leading-9 text-slate-400">
-            Career Quest is an account-free project by Shubham Jain that combines machine
+            Career Quest is an account-free project by Saumil Singhal that combines machine
             learning, live job data, learning resources, and voice-based interview coaching
             into one practical workflow.
           </p>

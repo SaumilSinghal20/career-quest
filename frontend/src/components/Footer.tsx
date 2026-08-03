@@ -25,7 +25,7 @@ export default function Footer() {
               A focused, account-free workspace for choosing a direction, validating it with
               evidence, building a plan, and practicing for the opportunity.
             </p>
-            <p className="mt-5 text-sm font-bold text-cq-lime">Built by Shubham Jain.</p>
+            <p className="mt-5 text-sm font-bold text-cq-lime">Built by Saumil Singhal.</p>
           </div>
 
           <div>
